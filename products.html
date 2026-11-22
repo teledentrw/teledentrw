@@ -80,7 +80,7 @@ margin-bottom:25px;
 }
 
 .card{
-background:rgb(243, 240, 240);
+background:white;
 padding:25px;
 border-radius:15px;
 box-shadow:0 2px 10px rgba(0,0,0,.08);
@@ -88,27 +88,76 @@ box-shadow:0 2px 10px rgba(0,0,0,.08);
 
 .grid{
 display:grid;
+
 grid-template-columns:
 repeat(auto-fit,minmax(280px,1fr));
+
 gap:20px;
 }
 
 .product-card{
-background:rgb(249, 248, 248);
+background:white;
 padding:20px;
-border-radius:15px;
-box-shadow:0 2px 15px rgba(0,0,0,.08);
+border-radius:25px;
+box-shadow:
+0 8px 25px rgba(0,0,0,.08);
+transition:
+transform .4s ease,
+box-shadow .4s ease;
+display:flex;
+flex-direction:column;
+height:100%;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+.product-card h3{
+margin-bottom:10px;
 }
 
 .product-image{
-height:100px;
-background:#eaf2fb;
-border-radius:12px;
+width:50px;
+height:220px;
 display:flex;
 align-items:center;
 justify-content:center;
-font-size:90px;
-margin-bottom:15px;
+margin-bottom:10px;
+overflow:hidden;
+border-radius:15px;
+background:rgb(254, 253, 253);
+}
+
+.products-image img{
+width:100%;
+height:100%;
+display:block;
+}
+
+.stat-card{
+background:#0a4d8c;
+color:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:
+transform .4s ease,
+box-shadow .4s ease;
+}
+
+.stat-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+align-items:stretch;
 }
 
 input,
@@ -126,14 +175,14 @@ background:#0e9431;
 color:white;
 padding:6px 12px;
 border-radius:20px;
-font-size:12px;
+font-size:18px;
 margin-top:10px;
 }
 
 .button{
 display:inline-block;
 padding:12px 22px;
-background:#22e663;
+background:green;
 color:white;
 text-decoration:none;
 border-radius:25px;
@@ -272,9 +321,9 @@ class="grid">
 <div
 class="product-card"
 data-category="toothbrush">
-
-<div class="product-image">
-🪥
+<div>
+<img src="assets/images/brushes.png" class="products-image img"
+alt="Soft Toothbrush">
 </div>
 
 <h3>
@@ -289,14 +338,23 @@ Recommended for daily brushing.
 Popular
 </span>
 
+<a
+href="#"
+class="button">
+
+View Product
+
+</a>
+
 </div>
 
 <div
 class="product-card"
 data-category="toothpaste">
 
-<div class="product-image">
-🦷
+<div>
+<img src="assets/images/tooth paste.png" class="products-image img"
+alt="Soft Toothbrush">
 </div>
 
 <h3>
@@ -310,6 +368,13 @@ Helps strengthen enamel.
 <span class="badge">
 Dentist Recommended
 </span>
+<a
+href="#"
+class="button">
+
+View Product
+
+</a>
 
 </div>
 
@@ -317,8 +382,9 @@ Dentist Recommended
 class="product-card"
 data-category="mouthwash">
 
-<div class="product-image">
-🧴
+<div>
+<img src="assets/images/brushes.png" class="products-image img"
+alt="Soft Toothbrush">
 </div>
 
 <h3>
@@ -332,6 +398,13 @@ Supports healthy gums.
 <span class="badge">
 Best Seller
 </span>
+<a
+href="#"
+class="button">
+
+View Product
+
+</a>
 
 </div>
 
@@ -339,8 +412,9 @@ Best Seller
 class="product-card"
 data-category="orthodontics">
 
-<div class="product-image">
-😁
+<div>
+<img src="assets/images/braces lit.png" class="products-image img"
+alt="Soft Toothbrush">
 </div>
 
 <h3>
@@ -351,14 +425,23 @@ Braces Care Kit
 Designed for orthodontic patients.
 </p>
 
+<a
+href="#"
+class="button">
+
+View Product
+
+</a>
+
 </div>
 
 <div
 class="product-card"
 data-category="kits">
 
-<div class="product-image">
-🎒
+<div>
+<img src="assets/images/oral kit.png" class="products-image img"
+alt="Soft Toothbrush">
 </div>
 
 <h3>
@@ -369,14 +452,23 @@ Family Oral Care Kit
 Complete dental care bundle.
 </p>
 
+<a
+href="#"
+class="button">
+
+View Product
+
+</a>
+
 </div>
 
 <div
 class="product-card"
 data-category="kits">
 
-<div class="product-image">
-✨
+<div>
+<img src="assets/images/premium.png" class="products-image img"
+alt="Soft Toothbrush">
 </div>
 
 <h3>
@@ -386,6 +478,14 @@ Premium Dental Kit
 <p>
 Professional oral hygiene package.
 </p>
+
+<a
+href="#"
+class="button">
+
+View Product
+
+</a>
 
 </div>
 
@@ -401,7 +501,11 @@ Recommended By Dentists
 
 <div class="grid">
 
-<div class="card">
+<div class="product-card">
+    <div>
+<img src="assets/images/dentist.png" class="products-image img"
+alt="Soft Toothbrush">
+</div>
 
 <h3>
 Prevention Kit
@@ -414,9 +518,20 @@ preventing common dental problems.
 
 </p>
 
+<a
+href="#"
+class="button">
+
+View Product
+
+</a>
 </div>
 
-<div class="card">
+<div class="product-card">
+    <div>
+<img src="assets/images/oral kit.png" class="products-image img"
+alt="Soft Toothbrush">
+</div>
 
 <h3>
 Children's Dental Kit
@@ -428,10 +543,21 @@ Specially selected products for
 younger patients.
 
 </p>
+<a
+href="#"
+class="button">
+
+View Product
+
+</a>
 
 </div>
 
-<div class="card">
+<div class="product-card">
+    <div>
+<img src="assets/images/braces lit.png" class="products-image img"
+alt="Soft Toothbrush">
+</div>
 
 <h3>
 Orthodontic Care Package
@@ -443,6 +569,13 @@ Recommended for patients
 using braces or aligners.
 
 </p>
+<a
+href="#"
+class="button">
+
+View Product
+
+</a>
 
 </div>
 

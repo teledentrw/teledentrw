@@ -62,13 +62,13 @@ line-height:1.8;
 .section{
 max-width:1200px;
 margin:auto;
-padding:20px 20px;
+padding: 5px;
 }
 
 .section h2{
 color:#0a4d8c;
 margin-bottom:25px;
-font-size:34px;
+font-size:30px;
 font-weight:700;
 }
 
@@ -79,11 +79,19 @@ gap:20px;
 }
 
 .card{
-background:rgb(244, 243, 243);
-padding:10px;
+background:rgb(255, 255, 255);
+padding:15px;
 border-radius:15px;
 box-shadow:0 2px 10px rgba(0,0,0,.08);
-font-size:15px;
+font-size:18px;
+transition:.3s;
+border-top:5px solid #0a3542;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 35px rgba(246, 4, 4, 0.12);
+
 }
 
 .resources-grid{
@@ -134,30 +142,17 @@ font-weight:400;
 }
 
 .resource{
-
 background:rgb(252, 251, 251);
-
 padding:10px;
-
 border-radius:24px;
-
-box-shadow:
-0 10px 25px rgba(0,0,0,.08);
-
+box-shadow:0 10px 25px rgba(0,0,0,.08);
 transition:.3s;
-
 border-top:5px solid #0A4D8C;
-
 }
 
 .resource:hover{
-
-transform:
-translateY(-6px);
-
-box-shadow:
-0 15px 35px rgba(0,0,0,.12);
-
+transform:translateY(-6px);
+box-shadow:0 15px 35px rgba(0,0,0,.12);
 }
 
 .badge{
@@ -172,23 +167,14 @@ margin-bottom:15px;
 }
 
 .news-badge{
-
 display:inline-block;
-
 padding:15px 16px;
-
 border-radius:20px;
-
 font-size:12px;
-
 font-weight:600;
-
 margin-bottom:15px;
-
 background:#e9f1f9;
-
 color:#1976D2;
-
 }
 
 .button{
@@ -608,7 +594,7 @@ Dental News
 
 <div class="grid">
 
-<div class="dental-news">
+<div class="card">
 
 <h3>
 AI in Dentistry
@@ -633,8 +619,6 @@ Read Article
 </div>
 
 <div class="card">
-
-<div class="dental-news">
 
 <h3>
 Preventive Care Campaigns
@@ -671,8 +655,6 @@ Read Article
 </div>
 
 <div class="card">
-
-<div class="dental-news">
 
 <h3>
 Tele-Dentistry Expansion

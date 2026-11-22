@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+Book Appointment | TeleDent Rwanda
+
+</title>
+
+<link rel="stylesheet" href="mobile.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f5f7fa;
+}
+
+.header{
+
+background:
+linear-gradient(
+135deg,
+#0a4d8c,
+#1565c0
+);
+
+padding:30px 20px;
+
+color:white;
+
+text-align:center;
+
+}
+
+.header h1{
+
+font-size:40px;
+
+margin-bottom:10px;
+
+}
+
+.container{
+
+max-width:1000px;
+
+margin:auto;
+
+padding:40px 20px;
+
+}
+
+.form-card{
+
+background:white;
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:
+0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.form-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+}
+
+.input-group{
+
+margin-bottom:20px;
+
+}
+
+.input-group label{
+
+display:block;
+
+font-weight:600;
+
+margin-bottom:8px;
+
+color:#0a4d8c;
+
+}
+
+input,
+select,
+textarea{
+
+width:100%;
+
+padding:14px;
+
+border:1px solid #ddd;
+
+border-radius:12px;
+
+font-size:15px;
+
+}
+
+textarea{
+
+resize:vertical;
+
+min-height:120px;
+
+}
+
+.submit-btn{
+
+background:#25c26e;
+
+color:white;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:30px;
+
+font-size:16px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.submit-btn:hover{
+
+transform:translateY(-3px);
+
+background:#1ea95e;
+
+}
+
+.info-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+margin-top:40px;
+
+}
+
+.info-card{
+
+background:white;
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.info-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.info-card h3{
+
+color:#0a4d8c;
+
+margin-bottom:10px;
+
+}
+
+.btn{
+
+color:white;
+background-color:green;
+font-size: 28px;
+font-weight:400;
+border-radius:10px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,.08);
+transition: .5s;
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+footer{
+
+background:#0a4d8c;
+
+color:white;
+
+text-align:center;
+
+padding:30px;
+
+margin-top:50px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>
+
+📅 Book Appointment
+
+</h1>
+
+<p>
+
+Schedule your consultation with a licensed dental professional.
+
+</p>
+
+</div>
+
+<div class="container">
+
+<div class="form-card">
+
+<form id="appointmentForm">
+
+<input
+id="fullname"
+type="text"
+required>
+
+<input
+id="email"
+type="email"
+required>
+
+<input
+id="phone"
+type="tel"
+required>
+
+<select id="dentist">
+
+<option>Select Dentist</option>
+
+</select>
+
+<input
+id="date"
+type="date"
+required>
+
+<select id="time">
+
+<option>Morning</option>
+<option>Afternoon</option>
+<option>Evening</option>
+
+</select>
+
+<textarea
+id="reason"
+required>
+
+</textarea>
+
+<button
+type="submit" class="btn">
+
+Book Appointment
+
+</button>
+
+</form>
+
+</div>
+
+<div class="info-grid">
+
+<div class="info-card">
+
+<h3>
+
+General Consultation
+
+</h3>
+
+<p>
+
+Professional oral health assessment and care.
+
+</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>
+
+Emergency Advice
+
+</h3>
+
+<p>
+
+Urgent dental support and guidance.
+
+</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>
+
+Virtual Consultation
+
+</h3>
+
+<p>
+
+Consult a dentist online from anywhere.
+
+</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>
+
+Follow-Up Visit
+
+</h3>
+
+<p>
+
+Review treatment progress and next steps.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+TeleDent Rwanda • Better Oral Healthcare Through Technology
+
+</p>
+
+</footer>
+
+<script>
+
+    const user =
+JSON.parse(
+localStorage.getItem("user")
+);
+
+if(user){
+
+document.getElementById(
+"fullname"
+).value =
+user.fullname || "";
+
+document.getElementById(
+"email"
+).value =
+user.email || "";
+
+}
+</script>
+
+</body>
+
+</html>
