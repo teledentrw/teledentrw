@@ -34,9 +34,34 @@ align-items:center;
 }
 
 .logo{
-font-size:28px;
-font-weight:bold;
+display:flex;
+align-items:center;
+gap:12px;
 color:white;
+font-size:28px;
+font-weight:800;
+}
+
+.logo-img{
+width:60px;
+height:60px;
+border-radius:30px;
+object-fit:contain;
+}
+
+.logo-text{
+white-space:nowrap;
+}
+
+.menu-btn{
+background:white;
+color:#0a4d8c;
+padding:10px 18px;
+border:none;
+border-radius:10px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
 }
 
 nav a{
@@ -199,6 +224,32 @@ margin-top:40px;
 }
 
 @media(max-width:768px){
+    
+}
+
+.logo{
+
+font-size:22px;
+
+}
+
+.logo-img{
+
+width:45px;
+
+height:45px;
+
+}
+
+.menu-btn{
+
+font-size:16px;
+
+padding:8px 12px;
+
+}
+
+@media(max-width:768px){
 
 .hero h1{
 font-size:36px;
@@ -219,7 +270,13 @@ href="mobile.css">
 <header>
 
 <div class="logo">
-🦷 TeleDent Rwanda
+
+<img src="logo.png" class="logo-img">
+
+<span class="logo-text">
+TeleDent Rwanda
+</span>
+
 </div>
 
 <nav>
@@ -322,7 +379,7 @@ class="grid">
 class="product-card"
 data-category="toothbrush">
 <div>
-<img src="assets/images/brushes.png" class="products-image img"
+<img src="brushes.png" class="products-image img"
 alt="Soft Toothbrush">
 </div>
 
@@ -353,7 +410,7 @@ class="product-card"
 data-category="toothpaste">
 
 <div>
-<img src="assets/images/tooth paste.png" class="products-image img"
+<img src="tooth paste.png" class="products-image img"
 alt="Soft Toothbrush">
 </div>
 
@@ -383,7 +440,7 @@ class="product-card"
 data-category="mouthwash">
 
 <div>
-<img src="assets/images/brushes.png" class="products-image img"
+<img src="brushes.png" class="products-image img"
 alt="Soft Toothbrush">
 </div>
 
@@ -413,7 +470,7 @@ class="product-card"
 data-category="orthodontics">
 
 <div>
-<img src="assets/images/braces lit.png" class="products-image img"
+<img src="braces lit.png" class="products-image img"
 alt="Soft Toothbrush">
 </div>
 
@@ -440,7 +497,7 @@ class="product-card"
 data-category="kits">
 
 <div>
-<img src="assets/images/oral kit.png" class="products-image img"
+<img src="oral kit.png" class="products-image img"
 alt="Soft Toothbrush">
 </div>
 
@@ -467,7 +524,7 @@ class="product-card"
 data-category="kits">
 
 <div>
-<img src="assets/images/premium.png" class="products-image img"
+<img src="premium.png" class="products-image img"
 alt="Soft Toothbrush">
 </div>
 
@@ -503,7 +560,7 @@ Recommended By Dentists
 
 <div class="product-card">
     <div>
-<img src="assets/images/dentist.png" class="products-image img"
+<img src="dentist.png" class="products-image img"
 alt="Soft Toothbrush">
 </div>
 
@@ -529,7 +586,7 @@ View Product
 
 <div class="product-card">
     <div>
-<img src="assets/images/oral kit.png" class="products-image img"
+<img src="oral kit.png" class="products-image img"
 alt="Soft Toothbrush">
 </div>
 
@@ -555,7 +612,7 @@ View Product
 
 <div class="product-card">
     <div>
-<img src="assets/images/braces lit.png" class="products-image img"
+<img src="braces lit.png" class="products-image img"
 alt="Soft Toothbrush">
 </div>
 

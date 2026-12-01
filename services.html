@@ -31,9 +31,34 @@ align-items:center;
 }
 
 .logo{
-font-size:28px;
-font-weight:bold;
+display:flex;
+align-items:center;
+gap:12px;
 color:white;
+font-size:28px;
+font-weight:800;
+}
+
+.logo-img{
+width:60px;
+height:60px;
+border-radius:30px;
+object-fit:contain;
+}
+
+.logo-text{
+white-space:nowrap;
+}
+
+.menu-btn{
+background:white;
+color:#0a4d8c;
+padding:10px 18px;
+border:none;
+border-radius:10px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
 }
 
 nav a{
@@ -401,7 +426,13 @@ id="menuBtn">
 <header>
 
 <div class="logo">
-🦷 TeleDent Rwanda
+
+<img src="logo.png" class="logo-img">
+
+<span class="logo-text">
+TeleDent Rwanda
+</span>
+
 </div>
 
 <nav>
@@ -506,7 +537,7 @@ Available Services
 data-category="consultation">
 
  <h3>
-  <img src="c:\Users\Dean Sango\OneDrive\SERIES\consultation.png"
+  <img src="consultation.png"
    alt="Dentist" class="service-card img">
 </h3>
 
@@ -532,7 +563,7 @@ Book Service
 <div class="service-card"
 data-category="diagnosis">
  <h3>
-  <img src="c:\Users\Dean Sango\OneDrive\SERIES\Screenshot 2026-11-20 165428.png"
+  <img src="Screenshot 2026-11-20 165428.png"
    alt="Dentist" class="service-card img">
 </h3>
 
@@ -558,7 +589,7 @@ Request Review
 <div class="service-card"
 data-category="diagnosis">
  <h3>
-  <img src="c:\Users\Dean Sango\OneDrive\SERIES\ortho.png"
+  <img src="ortho.png"
    alt="Dentist" class="service-card img">
 
 <h3>
@@ -582,7 +613,7 @@ Consut orthodontist
 <div class="service-card"
 data-category="prevention">
  <h3>
-  <img src="c:\Users\Dean Sango\OneDrive\SERIES\Services\oral health.png"
+  <img src="oral health.png"
    alt="Dentist" class="service-card img">
 </h3>
 
@@ -607,7 +638,7 @@ Get Advice
 <div class="service-card"
 data-category="specialist">
  <h3>
-  <img src="c:\Users\Dean Sango\OneDrive\SERIES\dental pain.png"
+  <img src="dental pain.png"
    alt="Dentist" class="service-card img">
 </h3>
 
@@ -632,7 +663,7 @@ Start Assessment
 <div class="service-card"
 data-category="specialist">
  <h3>
-  <img src="c:\Users\Dean Sango\OneDrive\SERIES\referral services.png"
+  <img src="referral services.png"
    alt="Dentist" class="service-card img">
 </h3>
 
